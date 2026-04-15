@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "sp1k3677@gmail.com",
+                "Name": "Matthew Nicolella"
+            }
+        ],
+        "Category": "Date and Time",
+        "Description": "Shows historical events, births, and deaths that happened on this day, powered by the Wikimedia API.",
+        "Icon": "view-calendar-day",
+        "Id": "com.github.sp1k36772.onthisday",
+        "License": "MIT",
+        "Name": "On This Day",
+        "Version": "1.0",
+        "Website": "https://github.com/sp1k36772/on-this-day-widget"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "KPackageStructure": "Plasma/Applet"
+}
